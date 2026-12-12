@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Med Mahfoudh | Portfolio Professional</title>
+  <style>
+    :root {
+      --primary: #00d2ff;
+      --secondary: #3a7bd5;
+      --bg: #0b0f1a;
+      --card-bg: #161e2d;
+      --text: #f1f5f9;
+      --text-muted: #94a3b8;
+      --accent: #00f2fe;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; scroll-behavior: smooth; }
+    body {
+      font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    /* Navigation */
+    nav {
+      position: fixed;
+      top: 0; width: 100%;
+      background: rgba(11, 15, 26, 0.9);
+      backdrop-filter: blur(10px);
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      padding: 15px 0;
+      z-index: 1000;
+      border-bottom: 1px solid rgba(0, 210, 255, 0.2);
+    }
+    nav a { color: var(--text); text-decoration: none; font-weight: bold; transition: 0.3s; font-size: 0.9rem; }
+    nav a:hover { color: var(--primary); }
+
+    /* Hero Section */
+    header {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      background: radial-gradient(circle at center, #1e293b 0%, #0b0f1a 100%);
+      padding: 20px;
+    }
+    .profile-img {
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      border: 5px solid var(--primary);
+      object-fit: cover;
+      margin-bottom: 20px;
+      box-shadow: 0 0 30px var(--primary);
+      animation: float 3s ease-in-out infinite;
+    }
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-15px); }
+    }
+    h1 { 
+      font-size: 3.5rem; 
+      margin-bottom: 10px; 
+      background: linear-gradient(to right, var(--primary), var(--accent)); 
+      -webkit-background-clip: text; 
+      -webkit-text-fill-color: transparent;
+    }
+    .title { font-size: 1.3rem; color: var(--text-muted); margin-bottom: 30px; max-width: 600px; }
+
+    /* Main Sections */
+    main { max-width: 1000px; margin: 0 auto; padding: 80px 20px; }
+    section {
+      background: var(--card-bg);
+      padding: 40px;
+      border-radius: 24px;
+      margin-bottom: 50px;
+      box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+      border: 1px solid rgba(255,255,255,0.05);
+    }
+    h2 { color: var(--primary); margin-bottom: 25px; font-size: 2rem; display: flex; align-items: center; gap: 15px; }
+    h2::before { content: ''; width: 6px; height: 30px; background: var(--primary); border-radius: 3px; }
+
+    /* Skills Grid */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .skill-card {
+      background: rgba(255,255,255,0.03);
+      padding: 20px;
+      border-radius: 15px;
+      border-right: 4px solid var(--primary);
+      transition: 0.3s;
+    }
+    .skill-card:hover { background: rgba(0, 210, 255, 0.1); transform: scale(1.05); }
+    .skill-card h3 { color: var(--accent); margin-bottom: 10px; }
+
+    /* Services */
+    .services-list { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 15px; }
+    .services-list li {
+      background: rgba(0,0,0,0.2);
+      padding: 15px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .services-list li::before { content: '⚡'; color: var(--primary); }
+
+    /* Contact */
+    .contact-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .contact-item {
+      padding: 25px;
+      background: rgba(0,0,0,0.3);
+      border-radius: 15px;
+      text-decoration: none;
+      color: var(--text);
+      text-align: center;
+      border: 1px solid transparent;
+      transition: 0.3s;
+    }
+    .contact-item:hover { border-color: var(--primary); background: rgba(0, 210, 255, 0.05); }
+    .contact-item strong { display: block; color: var(--primary); font-size: 1.2rem; margin-bottom: 5px; }
+
+    footer { text-align: center; padding: 50px; color: var(--text-muted); border-top: 1px solid rgba(255,255,255,0.05); }
+
+    @media (max-width: 600px) {
+      h1 { font-size: 2.2rem; }
+      nav { font-size: 0.7rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="#about">عني</a>
+    <a href="#skills">مهاراتي</a>
+    <a href="#services">خدماتي</a>
+    <a href="#contact">تواصل معي</a>
+  </nav>
+
+  <header>
+    <!-- 
+      مهم جداً: استبدل "profile.jpg" باسم صورتك الأولى 
+      تأكد أن الصورة موجودة في نفس المجلد مع هذا الملف 
+    -->
+    <img src="profile.jpg" alt="Med Mahfoudh" class="profile-img"> 
+    <h1>Med Mahfoudh</h1>
+    <p class="title">طالب سنة ثالثة رقميات في المعهد العالي للرقميات (SupNum)<br>متخصص في تطوير الويب والوسائط المتعددة</p>
+    <a href="#about" style="text-decoration:none; color:var(--bg); background:var(--primary); padding:12px 30px; border-radius:30px; font-weight:bold; transition:0.3s; box-shadow: 0 5px 15px rgba(0,210,255,0.4);" onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'">ابدأ الرحلة</a>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>من أنا؟</h2>
+      <p>أنا <strong>Med Mahfoudh</strong>، طالب في السنة الثالثة تخصص رقميات بـ <strong>المعهد العالي للرقميات</strong>. شغفي يكمن في تحويل الأفكار إلى واقع رقمي ملموس من خلال البرمجة والتصميم. أعمل على تطوير مهاراتي باستمرار لتقديم حلول برمجية مبتكرة تجمع بين الكفاءة التقنية والجمال البصري.</p>
+    </section>
+
+    <section id="skills">
+      <h2>الكفاءات والمهارات</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3>تطوير الواجهات (Frontend)</h3>
+          <p>إتقان HTML, CSS, JavaScript وبناء واجهات تفاعلية باستخدام React.</p>
+        </div>
+        <div class="skill-card">
+          <h3>قواعد البيانات (Backend)</h3>
+          <p>تصميم وإدارة قواعد البيانات باستخدام MySQL و PostgreSQL.</p>
+        </div>
+        <div class="skill-card">
+          <h3>الوسائط المتعددة (Multimedia)</h3>
+          <p>تصميم جرافيكي، مونتاج فيديو، وصناعة محتوى رقمي إبداعي.</p>
+        </div>
+        <div class="skill-card">
+          <h3>التقنيات الحديثة</h3>
+          <p>التعامل مع السحابة (Cloud) وإدارة المشاريع الرقمية الحديثة.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <h2>ماذا يمكنني أن أقدم؟</h2>
+      <ul class="services-list">
+        <li>تطوير مواقع ويب احترافية (Vitrine & Business)</li>
+        <li>برمجة تطبيقات الويب والهواتف الذكية</li>
+        <li>تصميم واجهات المستخدم (UI/UX) وشعارات</li>
+        <li>مونتاج فيديوهات إبداعية لصناع المحتوى</li>
+        <li>استشارات رقمية لتحويل المشاريع التقليدية إلى رقمية</li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>لنعمل معاً!</h2>
+      <div class="contact-container">
+        <a href="tel:+21636990992" class="contact-item">
+          <strong>اتصال هاتفي</strong>
+          36990992
+        </a>
+        <a href="mailto:medmahfoudh.soueidi@gmail.com" class="contact-item">
+          <strong>بريد إلكتروني</strong>
+          medmahfoudh.soueidi@gmail.com
+        </a>
+        <a href="#" class="contact-item">
+          <strong>LinkedIn</strong>
+          عرض ملفي المهني
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Med Mahfoudh | Ensemble, construisons le numérique de demain !</p>
+  </footer>
+
+</body>
+</html>
